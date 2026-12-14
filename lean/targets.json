@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F294-IsbellGordonGameForPrimeCyclicGroups",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7f3d2f8faede156599437302608c53d45245baabd93a5e6e2b93edbeed7e3a4e",
+      "source": {
+        "revision": "1cfe6a7d34b2563c33169f3173353134dc4206d9",
+        "path": "README.md",
+        "sha256": "54e807fc7ced8e50fd89974c7f4e22b78d4e860323038d5dfdc5be2033546882",
+        "authors": [
+          "John Isbell"
+        ],
+        "locator": "Page 2, Conjecture 1",
+        "prior_credit": "John Isbell posed the conjecture. M. A. Ollis recorded it in the sequenceable groups survey. Tong Niu records the original question and checks specific primes."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every prime $p>5$, Black has a winning strategy in the Gordon game on the cyclic group of order $p$.",
+          "title": "Isbell's Gordon game conjecture for prime cyclic groups",
+          "value": "This is the universal prime case posed by Isbell."
+        },
+        "zh": {
+          "statement": "对于每个素数 $p>5$，黑方在 $p$ 阶循环群的 Gordon 游戏中都有必胜策略。",
+          "title": "素数阶循环群上的 Isbell Gordon 游戏猜想",
+          "value": "这是 Isbell 提出的全部素数阶情形。"
+        }
+      }
+    }
+  }
 }
