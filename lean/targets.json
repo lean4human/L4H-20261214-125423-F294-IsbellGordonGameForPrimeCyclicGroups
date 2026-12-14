@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "7f3d2f8faede156599437302608c53d45245baabd93a5e6e2b93edbeed7e3a4e",
-      "source": {
-        "revision": "1cfe6a7d34b2563c33169f3173353134dc4206d9",
-        "path": "README.md",
-        "sha256": "54e807fc7ced8e50fd89974c7f4e22b78d4e860323038d5dfdc5be2033546882",
-        "authors": [
-          "John Isbell"
-        ],
-        "locator": "Page 2, Conjecture 1",
-        "prior_credit": "John Isbell posed the conjecture. M. A. Ollis recorded it in the sequenceable groups survey. Tong Niu records the original question and checks specific primes."
-      },
       "reading": {
         "en": {
           "statement": "For every prime $p>5$, Black has a winning strategy in the Gordon game on the cyclic group of order $p$.",
@@ -35,7 +23,43 @@
           "title": "素数阶循环群上的 Isbell Gordon 游戏猜想",
           "value": "这是 Isbell 提出的全部素数阶情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the original order and inclusivity of each finite range. Terminal means the next player has no legal move.",
+        "correspondence": {
+          "conclusion": "For every prime $p>5$, Black has a winning strategy in the Gordon game on the cyclic group of order $p$.",
+          "correspondence": "This is the universal prime case posed by Isbell.",
+          "definitions": "The file gives the legal steps and finite minimax definition, with the stated group and parameters.",
+          "hypotheses": "White moves first from the identity. Reaching a repeated position or using a repeated group step is illegal. The first player without a legal move loses.",
+          "reviewer": "site-review-E-j9qjPHPXN8YdIbkzYQ09R8NZY6gWQq8tRrdKmoWiQ",
+          "scope": "Page 2, Conjecture 1",
+          "source_statement": "Black wins"
+        },
+        "dependencies": "Lean and Mathlib finite sets, finite types and natural number arithmetic.",
+        "domains": "Finite groups represented by tables or explicit finite operations. Cyclic groups are additive residue groups.",
+        "evidence": {
+          "audit_sha256": "0b2a33eb06b1af411ebb885606f696cd5f3661ad83821089d681c4cccde1687c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "827dded9ce7fdbd8686eb70b83297ed2dedb640a2daee338b2152f5d0304faf2"
+        },
+        "nonvacuity": "The concrete groups and game starts exist for each specified order. The prime conjecture includes every prime past five.",
+        "preparer": "site-publication-1cfe6a7d34b2563c33169f3173353134dc4206d9",
+        "reviewer": "site-review-E-j9qjPHPXN8YdIbkzYQ09R8NZY6gWQq8tRrdKmoWiQ",
+        "source_sha256": "54e807fc7ced8e50fd89974c7f4e22b78d4e860323038d5dfdc5be2033546882",
+        "target_digest": "7f3d2f8faede156599437302608c53d45245baabd93a5e6e2b93edbeed7e3a4e"
+      },
+      "source": {
+        "authors": [
+          "John Isbell"
+        ],
+        "locator": "Page 2, Conjecture 1",
+        "path": "README.md",
+        "prior_credit": "John Isbell posed the conjecture. M. A. Ollis recorded it in the sequenceable groups survey. Tong Niu records the original question and checks specific primes.",
+        "revision": "1cfe6a7d34b2563c33169f3173353134dc4206d9",
+        "sha256": "54e807fc7ced8e50fd89974c7f4e22b78d4e860323038d5dfdc5be2033546882"
+      },
+      "state": "ready",
+      "target_digest": "7f3d2f8faede156599437302608c53d45245baabd93a5e6e2b93edbeed7e3a4e"
     }
   }
 }

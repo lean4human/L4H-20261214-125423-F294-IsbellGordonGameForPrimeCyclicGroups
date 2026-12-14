@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "首个允许素数为七，五和合数均不在范围内。",
+      "clause": "source-claim",
+      "conclusion": "初态先手无必胜策略正是后手必胜。",
+      "definitions": "循环群用模素数的加法表示，初始仅访问零。",
+      "dependencies": "每步新增一个位置，素数大小的递归深度足够。",
+      "hypotheses": "白方先手，每步同时要求步长和新位置未用。",
+      "nonvacuity": "模七群与空步长集给出实际可玩的起点。",
+      "quantifiers": "素数阶数严格大于五，全称量化所有合格素数。",
+      "scope_and_credit": "原始猜想仍开放，有限个素数的计算只作检验。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "827dded9ce7fdbd8686eb70b83297ed2dedb640a2daee338b2152f5d0304faf2",
+  "repository": "lean4human/L4H-20261214-125423-F294-IsbellGordonGameForPrimeCyclicGroups",
+  "reviewer_operation": "site-review-E-j9qjPHPXN8YdIbkzYQ09R8NZY6gWQq8tRrdKmoWiQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "素数阶数严格大于五，全称量化所有合格素数。循环群用模素数的加法表示，初始仅访问零。白方先手，每步同时要求步长和新位置未用。初态先手无必胜策略正是后手必胜。首个允许素数为七，五和合数均不在范围内。模七群与空步长集给出实际可玩的起点。每步新增一个位置，素数大小的递归深度足够。原始猜想仍开放，有限个素数的计算只作检验。",
+  "source_digest": "54e807fc7ced8e50fd89974c7f4e22b78d4e860323038d5dfdc5be2033546882",
+  "target_id": "proposition"
+}
